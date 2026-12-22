@@ -1,0 +1,6 @@
+segment,customers,churned,churn_rate,avg_monthly_charge,avg_tenure
+New monthly customers,589,353,0.599,828.438,2.942
+Service-troubled,958,276,0.288,789.385,17.222
+Payment-strain,285,78,0.274,793.965,16.744
+"Monthly, settled",529,89,0.168,799.902,20.733
+Committed and stable,639,73,0.114,778.552,15.269

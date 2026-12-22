@@ -1,0 +1,301 @@
+customer_id,segment,points,band,monthly_charges
+AL-100957,New monthly customers,9,High,899
+AL-101358,New monthly customers,9,High,699
+AL-101550,New monthly customers,8,High,1448
+AL-100721,New monthly customers,8,High,1299
+AL-100927,New monthly customers,8,High,1299
+AL-102279,New monthly customers,8,High,1048
+AL-101141,New monthly customers,8,High,899
+AL-101934,New monthly customers,8,High,899
+AL-101960,New monthly customers,8,High,848
+AL-101294,New monthly customers,8,High,699
+AL-101426,New monthly customers,8,High,699
+AL-101517,New monthly customers,8,High,699
+AL-102006,New monthly customers,8,High,699
+AL-102119,Service-troubled,8,High,699
+AL-102848,New monthly customers,8,High,648
+AL-100446,New monthly customers,8,High,499
+AL-101106,New monthly customers,8,High,499
+AL-101474,New monthly customers,7,High,1299
+AL-102665,Service-troubled,7,High,1299
+AL-100213,New monthly customers,7,High,1048
+AL-101091,New monthly customers,7,High,1048
+AL-100736,New monthly customers,7,High,848
+AL-100151,New monthly customers,7,High,699
+AL-100168,New monthly customers,7,High,699
+AL-100981,New monthly customers,7,High,699
+AL-101035,Service-troubled,7,High,699
+AL-102869,New monthly customers,7,High,699
+AL-101333,New monthly customers,7,High,648
+AL-102521,New monthly customers,7,High,648
+AL-100897,New monthly customers,7,High,499
+AL-101738,New monthly customers,7,High,499
+AL-101825,New monthly customers,7,High,499
+AL-102079,New monthly customers,7,High,499
+AL-101741,New monthly customers,6,High,1448
+AL-100923,New monthly customers,6,High,1299
+AL-101771,New monthly customers,6,High,1299
+AL-102367,New monthly customers,6,High,1299
+AL-102944,New monthly customers,6,High,1299
+AL-100619,New monthly customers,6,High,1048
+AL-101695,New monthly customers,6,High,1048
+AL-101853,New monthly customers,6,High,1048
+AL-102400,New monthly customers,6,High,1048
+AL-102988,New monthly customers,6,High,1048
+AL-100113,Service-troubled,6,High,943
+AL-100149,New monthly customers,6,High,899
+AL-100174,Service-troubled,6,High,899
+AL-100212,Service-troubled,6,High,899
+AL-100639,New monthly customers,6,High,899
+AL-101733,New monthly customers,6,High,899
+AL-102099,Service-troubled,6,High,899
+AL-102256,Service-troubled,6,High,899
+AL-102271,New monthly customers,6,High,899
+AL-102327,New monthly customers,6,High,899
+AL-102491,New monthly customers,6,High,899
+AL-102496,Service-troubled,6,High,899
+AL-102562,New monthly customers,6,High,899
+AL-102672,New monthly customers,6,High,899
+AL-100073,New monthly customers,6,High,848
+AL-100956,New monthly customers,6,High,848
+AL-101029,New monthly customers,6,High,848
+AL-101344,New monthly customers,6,High,848
+AL-101558,New monthly customers,6,High,848
+AL-102092,New monthly customers,6,High,848
+AL-102371,Service-troubled,6,High,848
+AL-100140,Service-troubled,6,High,763
+AL-100093,New monthly customers,6,High,699
+AL-100227,New monthly customers,6,High,699
+AL-100481,Service-troubled,6,High,699
+AL-100483,Service-troubled,6,High,699
+AL-100588,New monthly customers,6,High,699
+AL-100597,New monthly customers,6,High,699
+AL-100665,Service-troubled,6,High,699
+AL-100726,New monthly customers,6,High,699
+AL-100751,New monthly customers,6,High,699
+AL-100788,New monthly customers,6,High,699
+AL-101044,Service-troubled,6,High,699
+AL-101047,New monthly customers,6,High,699
+AL-101127,New monthly customers,6,High,699
+AL-101178,Service-troubled,6,High,699
+AL-101204,Service-troubled,6,High,699
+AL-101237,New monthly customers,6,High,699
+AL-101401,New monthly customers,6,High,699
+AL-101594,New monthly customers,6,High,699
+AL-101809,New monthly customers,6,High,699
+AL-101872,New monthly customers,6,High,699
+AL-102117,New monthly customers,6,High,699
+AL-102218,New monthly customers,6,High,699
+AL-102288,New monthly customers,6,High,699
+AL-102520,Service-troubled,6,High,699
+AL-102595,Service-troubled,6,High,699
+AL-102876,New monthly customers,6,High,699
+AL-102886,New monthly customers,6,High,699
+AL-102895,New monthly customers,6,High,699
+AL-102932,Service-troubled,6,High,699
+AL-102939,Service-troubled,6,High,699
+AL-100101,New monthly customers,6,High,648
+AL-100122,New monthly customers,6,High,648
+AL-100189,Service-troubled,6,High,648
+AL-100242,New monthly customers,6,High,648
+AL-100630,Service-troubled,6,High,648
+AL-101081,New monthly customers,6,High,648
+AL-101310,New monthly customers,6,High,648
+AL-101832,New monthly customers,6,High,648
+AL-101859,New monthly customers,6,High,648
+AL-102245,Service-troubled,6,High,648
+AL-102497,New monthly customers,6,High,648
+AL-102900,Service-troubled,6,High,648
+AL-100399,Service-troubled,6,High,629
+AL-101699,Service-troubled,6,High,629
+AL-101833,Service-troubled,6,High,629
+AL-100143,New monthly customers,6,High,499
+AL-100257,Service-troubled,6,High,499
+AL-100398,Service-troubled,6,High,499
+AL-100440,New monthly customers,6,High,499
+AL-100560,New monthly customers,6,High,499
+AL-100796,Service-troubled,6,High,499
+AL-101098,Service-troubled,6,High,499
+AL-101124,Service-troubled,6,High,499
+AL-101810,New monthly customers,6,High,499
+AL-101818,New monthly customers,6,High,499
+AL-102014,New monthly customers,6,High,499
+AL-102428,New monthly customers,6,High,499
+AL-102589,Service-troubled,6,High,499
+AL-100793,Service-troubled,6,High,449
+AL-102701,Service-troubled,5,High,1648
+AL-100177,New monthly customers,5,High,1448
+AL-100657,New monthly customers,5,High,1448
+AL-100900,New monthly customers,5,High,1448
+AL-101082,New monthly customers,5,High,1448
+AL-101662,New monthly customers,5,High,1448
+AL-102037,Payment-strain,5,High,1448
+AL-102043,New monthly customers,5,High,1448
+AL-102380,New monthly customers,5,High,1448
+AL-102910,New monthly customers,5,High,1448
+AL-100224,Service-troubled,5,High,1299
+AL-100340,New monthly customers,5,High,1299
+AL-100409,New monthly customers,5,High,1299
+AL-100718,New monthly customers,5,High,1299
+AL-100784,New monthly customers,5,High,1299
+AL-100833,New monthly customers,5,High,1299
+AL-100872,Service-troubled,5,High,1299
+AL-100899,New monthly customers,5,High,1299
+AL-101445,New monthly customers,5,High,1299
+AL-101501,New monthly customers,5,High,1299
+AL-102129,New monthly customers,5,High,1299
+AL-102343,New monthly customers,5,High,1299
+AL-102547,New monthly customers,5,High,1299
+AL-102244,Service-troubled,5,High,1169
+AL-100222,Service-troubled,5,High,1099
+AL-100346,Service-troubled,5,High,1099
+AL-101188,Service-troubled,5,High,1099
+AL-102369,New monthly customers,5,High,1099
+AL-100138,Service-troubled,5,High,1048
+AL-100621,New monthly customers,5,High,1048
+AL-100694,Service-troubled,5,High,1048
+AL-101075,New monthly customers,5,High,1048
+AL-101315,Service-troubled,5,High,1048
+AL-101406,Service-troubled,5,High,1048
+AL-101524,New monthly customers,5,High,1048
+AL-102051,Service-troubled,5,High,1048
+AL-102412,Service-troubled,5,High,1048
+AL-102580,New monthly customers,5,High,1048
+AL-102741,New monthly customers,5,High,1048
+AL-102840,Service-troubled,5,High,1048
+AL-102937,New monthly customers,5,High,1048
+AL-102949,Service-troubled,5,High,1048
+AL-102453,Service-troubled,5,High,989
+AL-100035,New monthly customers,5,High,899
+AL-100103,New monthly customers,5,High,899
+AL-100333,Service-troubled,5,High,899
+AL-100389,New monthly customers,5,High,899
+AL-100472,New monthly customers,5,High,899
+AL-100603,New monthly customers,5,High,899
+AL-100669,Payment-strain,5,High,899
+AL-101031,Service-troubled,5,High,899
+AL-101295,Service-troubled,5,High,899
+AL-101471,New monthly customers,5,High,899
+AL-101519,New monthly customers,5,High,899
+AL-101533,New monthly customers,5,High,899
+AL-101559,New monthly customers,5,High,899
+AL-101611,New monthly customers,5,High,899
+AL-101665,New monthly customers,5,High,899
+AL-101709,New monthly customers,5,High,899
+AL-101847,Service-troubled,5,High,899
+AL-101987,New monthly customers,5,High,899
+AL-101997,Service-troubled,5,High,899
+AL-102000,New monthly customers,5,High,899
+AL-102058,Service-troubled,5,High,899
+AL-102124,New monthly customers,5,High,899
+AL-102347,New monthly customers,5,High,899
+AL-102556,Service-troubled,5,High,899
+AL-102690,New monthly customers,5,High,899
+AL-102739,New monthly customers,5,High,899
+AL-102780,Service-troubled,5,High,899
+AL-102805,New monthly customers,5,High,899
+AL-102967,New monthly customers,5,High,899
+AL-102985,Service-troubled,5,High,899
+AL-100367,New monthly customers,5,High,848
+AL-100445,New monthly customers,5,High,848
+AL-100492,Service-troubled,5,High,848
+AL-100734,Service-troubled,5,High,848
+AL-100845,New monthly customers,5,High,848
+AL-100850,New monthly customers,5,High,848
+AL-100909,New monthly customers,5,High,848
+AL-100930,Service-troubled,5,High,848
+AL-100964,New monthly customers,5,High,848
+AL-100968,New monthly customers,5,High,848
+AL-101079,New monthly customers,5,High,848
+AL-101247,New monthly customers,5,High,848
+AL-101283,New monthly customers,5,High,848
+AL-101367,Service-troubled,5,High,848
+AL-101508,New monthly customers,5,High,848
+AL-101720,Service-troubled,5,High,848
+AL-101729,Service-troubled,5,High,848
+AL-101742,New monthly customers,5,High,848
+AL-101747,New monthly customers,5,High,848
+AL-101765,New monthly customers,5,High,848
+AL-101849,New monthly customers,5,High,848
+AL-101860,Service-troubled,5,High,848
+AL-101943,New monthly customers,5,High,848
+AL-102054,New monthly customers,5,High,848
+AL-102062,Service-troubled,5,High,848
+AL-102308,New monthly customers,5,High,848
+AL-102310,New monthly customers,5,High,848
+AL-102529,Service-troubled,5,High,848
+AL-102546,New monthly customers,5,High,848
+AL-102569,New monthly customers,5,High,848
+AL-102639,New monthly customers,5,High,848
+AL-102752,New monthly customers,5,High,848
+AL-102782,New monthly customers,5,High,848
+AL-102802,New monthly customers,5,High,848
+AL-102812,New monthly customers,5,High,848
+AL-102815,Service-troubled,5,High,848
+AL-102970,New monthly customers,5,High,848
+AL-100870,Service-troubled,5,High,809
+AL-101238,Service-troubled,5,High,809
+AL-101557,Service-troubled,5,High,763
+AL-101986,Service-troubled,5,High,763
+AL-102762,Service-troubled,5,High,763
+AL-100099,New monthly customers,5,High,699
+AL-100104,New monthly customers,5,High,699
+AL-100112,New monthly customers,5,High,699
+AL-100116,New monthly customers,5,High,699
+AL-100125,New monthly customers,5,High,699
+AL-100347,New monthly customers,5,High,699
+AL-100391,New monthly customers,5,High,699
+AL-100517,New monthly customers,5,High,699
+AL-100582,New monthly customers,5,High,699
+AL-100595,New monthly customers,5,High,699
+AL-100631,New monthly customers,5,High,699
+AL-100760,New monthly customers,5,High,699
+AL-100811,Service-troubled,5,High,699
+AL-100816,Service-troubled,5,High,699
+AL-100991,Service-troubled,5,High,699
+AL-101014,Service-troubled,5,High,699
+AL-101119,New monthly customers,5,High,699
+AL-101129,New monthly customers,5,High,699
+AL-101205,New monthly customers,5,High,699
+AL-101320,New monthly customers,5,High,699
+AL-101394,New monthly customers,5,High,699
+AL-101399,Service-troubled,5,High,699
+AL-101425,New monthly customers,5,High,699
+AL-101462,New monthly customers,5,High,699
+AL-101663,New monthly customers,5,High,699
+AL-101677,Service-troubled,5,High,699
+AL-101707,New monthly customers,5,High,699
+AL-101711,Service-troubled,5,High,699
+AL-101736,New monthly customers,5,High,699
+AL-101918,New monthly customers,5,High,699
+AL-101927,Service-troubled,5,High,699
+AL-102050,New monthly customers,5,High,699
+AL-102103,New monthly customers,5,High,699
+AL-102126,Service-troubled,5,High,699
+AL-102451,New monthly customers,5,High,699
+AL-102466,New monthly customers,5,High,699
+AL-102525,New monthly customers,5,High,699
+AL-102659,Service-troubled,5,High,699
+AL-102729,Service-troubled,5,High,699
+AL-102732,New monthly customers,5,High,699
+AL-102794,Service-troubled,5,High,699
+AL-102825,Service-troubled,5,High,699
+AL-102861,Service-troubled,5,High,699
+AL-102909,Service-troubled,5,High,699
+AL-100377,New monthly customers,5,High,648
+AL-100405,New monthly customers,5,High,648
+AL-100554,New monthly customers,5,High,648
+AL-100873,New monthly customers,5,High,648
+AL-100907,Service-troubled,5,High,648
+AL-101020,New monthly customers,5,High,648
+AL-101413,New monthly customers,5,High,648
+AL-101461,New monthly customers,5,High,648
+AL-101610,New monthly customers,5,High,648
+AL-101757,New monthly customers,5,High,648
+AL-101759,Service-troubled,5,High,648
+AL-101786,New monthly customers,5,High,648
+AL-101873,New monthly customers,5,High,648
+AL-101961,Service-troubled,5,High,648
+AL-102089,New monthly customers,5,High,648
+AL-102229,New monthly customers,5,High,648
+AL-102268,New monthly customers,5,High,648
