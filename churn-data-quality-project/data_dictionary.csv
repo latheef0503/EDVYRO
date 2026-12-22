@@ -1,0 +1,14 @@
+column,type,description
+CustomerID,text,Unique customer identifier
+Gender,category,Female or Male
+Age,integer,Customer age in years
+TenureMonths,integer,Months as a customer
+SubscriptionType,category,"Basic, Pro or Enterprise"
+MonthlyCharges,decimal,Charge per month (currency not stated)
+TotalCharges,decimal,Total charged to date (currency not stated)
+ContractType,category,"Month-to-Month, One Year or Two Year"
+SupportTickets,integer,Number of support tickets (time period not stated)
+PaymentMethod,category,Payment method used
+Churn,category,Yes if the customer left
+ChurnFlag,integer,Derived: 1 = Yes and 0 = No
+TenureBand,category,"Derived: 0-12, 13-24, 25+ months"
